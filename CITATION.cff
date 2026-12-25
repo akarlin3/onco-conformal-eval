@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "onco-conformal-eval: Clinical Oncology NLP Evaluation, Conformal Selective-Abstention, and Downstream Survival Modeling Harness"
+message: "If you use this software in your research, please cite it using the metadata below."
+type: software
+authors:
+  - name: "onco-conformal-eval contributors"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-25"
+keywords:
+  - clinical-nlp
+  - oncology
+  - conformal-risk-control
+  - selective-abstention
+  - survival-analysis
+  - llm-evaluation

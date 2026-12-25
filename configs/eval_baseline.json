@@ -1,0 +1,9 @@
+{
+  "description": "Deterministic offline CI regression baseline (extractor=mock, n=400, seed=42, alpha=0.05)",
+  "max_hallucination_rate": 0.045,
+  "min_boundary_adherence_rate": 0.90,
+  "selective_error_tolerance": 0.015,
+  "min_extraction_f1": 0.84,
+  "min_xgb_cox_conformal_c_index": 0.74,
+  "min_torch_deepsurv_conformal_c_index": 0.74
+}
